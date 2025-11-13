@@ -21,9 +21,9 @@ function Sidebar() {
 
       <div className="section">
         <h3>Skills</h3>
-        <div className="skill"><span>React</span><span>Beginner</span></div>
-        <div className="skill"><span>JavaScript</span><span>Beginner</span></div>
-        <div className="skill"><span>CSS</span><span>Beginner</span></div>
+        <div className="skill"><span>React</span><span> Beginner</span></div>
+        <div className="skill"><span>JavaScript</span><span> Beginner</span></div>
+        <div className="skill"><span>CSS</span><span> Beginner</span></div>
       </div>
 
       <div className="section">
